@@ -1,0 +1,16 @@
+1. Qual foi a parte mais desafiadora do projeto e como você a superou.
+
+
+A parte mais desafiadora do projeto foi organizar corretamente a lógica de vendas, garantindo que os produtos fossem adicionados, calculados no subtotal e descontados do estoque de forma consistente.  
+Para superar essa dificuldade, revisei o fluxo de métodos passo a passo, utilizando testes simples no console para validar cada funcionalidade antes de integrá-las ao código final. Isso ajudou a identificar rapidamente erros de lógica e corrigir inconsistências.
+
+2. Uso de IA como ferramenta  
+
+Utilizei o ChatGPT e o Gemini como apoio em algumas etapas do desenvolvimento.
+
+Alguns dos prompts utilizados foram:  
+“Quais são as diferenças entre usar printf e println nesse caso?”
+“Me dê exemplos de outros formatos possíveis no printf para alinhar valores em tabelas.”
+
+A resposta fornecida me ajudou a formatar uma nota fiscal mais completa e legível, com colunas alinhadas, incluindo subtotal e total. Isso agilizou o processo e trouxe clareza no codigo final do projeto. 
+Além disso, utilizei a IA para explicações sobre vetores e formatação com `printf`, o que facilitou o aprendizado e o uso  dos recursos na implementação.
